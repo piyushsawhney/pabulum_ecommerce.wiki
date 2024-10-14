@@ -45,17 +45,15 @@ POST {{BASE_URL}}/users/register
 | `password`   | string | Yes      | Password for the account (minimum 8 characters).|
 | `first_name` | string | Yes      | User's first name.                              |
 | `last_name`  | string | Yes      | User's last name.                               |
-| `phone`      | string | No       | User's phone number (optional).                  |
+| `phone`      | string | No       | User's phone number with country code. Eg. +919988776655(optional).                  |
 
 ##### Example Request
 
 ```http
 POST {{BASE_URL}}/users/register HTTP/1.1
-Host: api.yourecommerceapp.com
 Content-Type: application/json
 
 {
-  "username": "john_doe",
   "email": "john@example.com",
   "password": "SecurePass123",
   "first_name": "John",
@@ -75,7 +73,6 @@ Content-Type: application/json
   "message": "User registered successfully.",
   "user": {
     "id": "string",
-    "username": "john_doe",
     "email": "john@example.com",
     "first_name": "John",
     "last_name": "Doe",
