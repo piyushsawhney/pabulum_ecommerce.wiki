@@ -8,13 +8,13 @@ BASE_URL = https://api.yourecommerceapp.com/v1
 
 ## User Flows
 
-### Register User
+### **Register User**
 
 ```
 POST {{BASE_URL}}/users/register
 ```
 
-#### Request
+#### **Request**
 
 ##### Headers
 
@@ -64,7 +64,7 @@ Content-Type: application/json
 }
 ```
 
-#### Response
+#### **Response**
 
 ##### Success Response
 
