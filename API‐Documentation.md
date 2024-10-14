@@ -1,5 +1,5 @@
 # Wiki Index
 
 - [[API-Documentation]]
-  - [[API-Documentation/ChildPage1]]
+  - [[API‐Documentation/User‐Management]]
   - [[API-Documentation/ChildPage2]]
