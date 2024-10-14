@@ -27,7 +27,6 @@ POST {{BASE_URL}}/users/register
 
 ```json
 {
-  "username": "string",
   "email": "string",
   "password": "string",
   "first_name": "string",
@@ -40,7 +39,6 @@ POST {{BASE_URL}}/users/register
 
 | Name         | Type   | Required | Description                                      |
 |--------------|--------|----------|--------------------------------------------------|
-| `username`   | string | Yes      | Unique username for the user.                    |
 | `email`      | string | Yes      | User's email address (must be unique).           |
 | `password`   | string | Yes      | Password for the account (minimum 8 characters).|
 | `first_name` | string | Yes      | User's first name.                              |
