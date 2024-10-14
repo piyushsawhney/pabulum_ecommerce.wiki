@@ -15,15 +15,15 @@ BASE_URL = https://api.yourecommerceapp.com/v1
 POST {{BASE_URL}}/users/register
 ```
 
-## Request
+#### Request
 
-### Headers
+#### Headers
 
 | Name             | Type   | Description                      |
 |------------------|--------|----------------------------------|
 | `Content-Type`   | string | Must be `application/json`      |
 
-### Request Body
+#### Request Body
 
 ```json
 {
@@ -36,7 +36,7 @@ POST {{BASE_URL}}/users/register
 }
 ```
 
-### Parameters
+#### Parameters
 
 | Name         | Type   | Required | Description                                      |
 |--------------|--------|----------|--------------------------------------------------|
@@ -46,7 +46,7 @@ POST {{BASE_URL}}/users/register
 | `last_name`  | string | Yes      | User's last name.                               |
 | `mobile_no`  | string | No       | User's phone number, with country code (Eg: "+919988776655") (optional).                  |
 
-### Example Request
+#### Example Request
 POST {{BASE_URL}}/users/register HTTP/1.1
 Content-Type: application/json
 
@@ -58,9 +58,9 @@ Content-Type: application/json
   "mobile_no": "+1234567890"
 }
 
-## Response
+#### Response
 
-### Success Response
+#### Success Response
 
 **Code:** `201 Created`
 
@@ -70,7 +70,7 @@ Content-Type: application/json
 }
 ```
 
-### Error Response
+#### Error Response
 
 **Code:** `400 Bad Request`
 
@@ -96,7 +96,7 @@ Content-Type: application/json
 }
 ```
 
-## Validation Rules
+#### Validation Rules
 
 - **Email**: Must be a valid email format and unique.
 - **Password**: Must contain at least one uppercase letter, one lowercase letter, one number, and be a minimum of 8 characters.
